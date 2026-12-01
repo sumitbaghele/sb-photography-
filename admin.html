@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB Photography | Admin Login</title>
+    <link rel="stylesheet" href="%BASE_URL%style.css">
+</head>
+
+<body class="admin-page">
+
+    <main class="login-card">
+        <img src="/my%20logo.jpeg" alt="SB Photography Logo">
+
+        <p class="eyebrow">SB PHOTOGRAPHY STUDIO</p>
+        <h1>Admin Login</h1>
+        <p>Sign in to manage your photography portfolio.</p>
+
+        <form id="login-form">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="Enter admin email" required>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter password" required>
+
+            <button type="submit" class="primary-btn">Login to Dashboard</button>
+            <p id="login-message" role="status"></p>
+        </form>
+
+        <a href="/">← Back to Website</a>
+    </main>
+
+    <script type="module" src="%BASE_URL%admin.js"></script>
+</body>
+
+</html>

@@ -1,18 +1,158 @@
-<html>
-    <style>
-        frame{
-            border: 3px solid rgb(223, 223, 101);
-            background-color: rgb(135, 206, 115);
-        }
-       
-    </style>
-    <frameset rows="20%,*">
-        <frame name="f1"src="sb.html"></frame>
-                                                                                                                                                                                                    
-        <frameset cols="23%,*">
-            <frame name="ff2"src="fhome.html"></frame>
-          <frame name="f2" src="home.html"></frame>
-        </frameset>
-    </frameset>
-    
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SB Photography Studio | Har Yaad Ko Karo Amar</title>
+
+    <meta name="description" content="SB Photography Studio - Wedding, Pre-Wedding, Candid, Cinematic and Event Photography in Gondia, Maharashtra.">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="brand">
+            <img src="/my%20logo.jpeg" alt="SB Photography Logo">
+            <span>SB PHOTOGRAPHY</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="nav-btn" href="#contact">Book Your Shoot</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">SB PHOTOGRAPHY STUDIO · GONDIA</p>
+
+                <h1>Every Picture<br>
+                    <span>Tells Your Story.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We capture emotions, celebrate beautiful moments and turn your memories into timeless stories.
+                </p>
+
+                <a href="#portfolio" class="primary-btn">
+          Explore Our Work →
+        </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="/d1.avif" alt="Photography by SB Photography Studio">
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <p class="eyebrow">OUR STORY</p>
+            <h2>Har Yaad Ko Karo Amar</h2>
+            <p>
+                At SB Photography Studio, we believe every moment deserves to be remembered. From weddings to special celebrations, we capture your memories with creativity, passion and perfection.
+            </p>
+        </section>
+
+        <section class="section" id="services">
+            <p class="eyebrow">WHAT WE DO</p>
+            <h2>Our Photography Services</h2>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <img src="/a1.jpeg" alt="Wedding Photography">
+                    <h3>Wedding Photography</h3>
+                </article>
+
+                <article class="service-card">
+                    <img src="/p1.jpeg" alt="Pre Wedding Photography">
+                    <h3>Pre-Wedding Shoot</h3>
+                </article>
+
+                <article class="service-card">
+                    <img src="/can1.jpeg" alt="Candid Photography">
+                    <h3>Candid Photography</h3>
+                </article>
+
+                <article class="service-card">
+                    <img src="/c2.jpeg" alt="Cinematic Photography">
+                    <h3>Cinematic Films</h3>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="section portfolio" id="portfolio">
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Our Recent Portfolio</h2>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="wedding">Wedding</button>
+                <button class="filter-btn" data-category="pre-wedding">Pre-Wedding</button>
+                <button class="filter-btn" data-category="candid">Candid</button>
+                <button class="filter-btn" data-category="birthday">Birthday & Events</button>
+                <button class="filter-btn" data-category="cinematic">Cinematic</button>
+            </div>
+
+            <div class="gallery-grid" id="portfolio-gallery">
+                <p>Loading our latest photographs...</p>
+            </div>
+        </section>
+
+
+        <section class="section videos" id="videos">
+            <p class="eyebrow">CINEMATIC STORIES</p>
+            <h2>Our Films & Videos</h2>
+            <p>Beautiful moments, captured forever.</p>
+            <div id="video-gallery"></div>
+        </section>
+        <section class="section reviews" id="reviews">
+            <p class="eyebrow">CLIENT LOVE</p>
+            <h2>What Our Clients Say</h2>
+            <p>Every photograph tells a story. Here's what our clients say about their experience.</p>
+            <div id="reviews-list">
+                <p>Loading client reviews...</p>
+            </div>
+            <div class="review-form-box">
+                <h3>Share Your Experience</h3>
+                <form id="review-form"><label for="client-name">Your Name</label><input type="text" id="client-name" required maxlength="80" placeholder="Enter your name"><label for="client-rating">Your Rating</label><select id="client-rating" required><option value="">Select Rating</option><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very Good</option><option value="3">★★★ - Good</option><option value="2">★★ - Average</option><option value="1">★ - Poor</option></select>
+                    <label for="client-review">Your Feedback</label><textarea id="client-review" required maxlength="1000" placeholder="Share your experience..."></textarea><button type="submit" class="primary-btn">Submit Review</button>
+                    <p id="review-message"></p>
+                </form>
+            </div>
+        </section>
+        <section class="section contact" id="contact">
+            <p class="eyebrow">LET'S CREATE MEMORIES</p>
+            <h2>Book Your Special Shoot</h2>
+            <p>Let's make your beautiful moments unforgettable.</p>
+
+            <a href="https://wa.me/918055150951" target="_blank" rel="noopener noreferrer" class="primary-btn">
+        Contact on WhatsApp
+      </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>SB Photography Studio</h3>
+        <p>Har Yaad Ko Karo Amar</p>
+        <p>Gondia, Maharashtra</p>
+        <a href="https://www.instagram.com/sbphotography_studio/" target="_blank" rel="noopener noreferrer">
+      Instagram @sbphotography_studio
+    </a>
+        <p>© 2026 SB Photography Studio. All Rights Reserved.</p>
+    </footer>
+    <script type="module" src="/main.js"></script>
+</body>
+
 </html>

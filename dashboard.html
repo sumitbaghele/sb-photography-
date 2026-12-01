@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<label for="media-category">Select Category</label>
+<select id="media-category" required>
+  <option value="">Choose Category</option>
+  <option value="wedding">Wedding Photography</option>
+  <option value="pre-wedding">Pre-Wedding</option>
+  <option value="candid">Candid Photography</option>
+  <option value="birthday">Birthday & Events</option>
+  <option value="cinematic">Cinematic Videos</option>
+</select>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SB Photography | Admin Dashboard</title>
+    <link rel="stylesheet" href="%BASE_URL%style.css">
+</head>
+
+<body class="admin-page">
+
+    <main class="login-card" style="max-width:650px;">
+        <img src="/my%20logo.jpeg" alt="SB Photography Logo">
+
+        <p class="eyebrow">SB PHOTOGRAPHY STUDIO</p>
+        <h1>Admin Dashboard</h1>
+        <p id="dashboard-message">Checking login...</p>
+
+        <hr>
+
+        <h2>Upload Portfolio Media</h2>
+
+        <form id="upload-form">
+            <label for="media-file">Select Photo or Video</label>
+            <input type="file" id="media-file" accept="image/*,video/*" required>
+
+            <label for="media-title">Media Title</label>
+            <input type="text" id="media-title" placeholder="Enter photo/video title" required>
+            <hr>
+
+            <h2>Client Reviews Management</h2>
+            <p>Review clients' feedback and approve genuine reviews.</p>
+
+            <div id="admin-reviews-list">
+                Loading client reviews...
+            </div>
+            <button type="submit" class="primary-btn">
+        Upload Media
+
+
+
+      </button>
+
+            <p id="upload-message" role="status"></p>
+        </form>
+
+        <hr>
+
+        <h2>Uploaded Media</h2>
+        <div id="media-list"></div>
+
+        <button id="logout-btn" class="primary-btn">Logout</button>
+    </main>
+
+    <script type="module" src="%BASE_URL%dashboard.js"></script>
+</body>
+
+</html>
